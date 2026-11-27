@@ -23,7 +23,7 @@ function About() {
                 className="h-0.5 w-6 bg-charcoal lg:hidden"
               />
             </p>
-            <h2 className="text-2xl leading-snug font-semibold md:text-3xl">
+            <h2 className="text-3xl leading-tight font-bold md:text-4xl lg:text-5xl">
               Hi, I'm RC
             </h2>
             <p className="text-lg leading-relaxed md:text-xl">

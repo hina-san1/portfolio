@@ -1,6 +1,7 @@
 ﻿import Navbar from './components/layout/Navbar.tsx'
 import Hero from './sections/Hero.tsx'
 import About from './sections/About.tsx'
+import Skills from './sections/Skills.tsx'
 
 function App() {
   return (
@@ -9,6 +10,7 @@ function App() {
       <main>
         <Hero />
         <About />
+        <Skills />
       </main>
     </>
   )
