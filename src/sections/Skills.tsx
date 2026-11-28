@@ -1,5 +1,5 @@
+import SkillChip from '../components/ui/SkillChip.tsx'
 import { skillCategories } from '../data/skills.ts'
-import { cn } from '../lib/cn.ts'
 
 function Skills() {
   return (
@@ -42,23 +42,7 @@ function Skills() {
               </div>
               <ul className="flex flex-wrap gap-2 md:gap-2.5">
                 {skills.map((skill) => (
-                  <li
-                    key={skill.name}
-                    className="flex items-center gap-2 rounded-full bg-surface-2 px-3.5 py-2 text-sm font-medium"
-                  >
-                    <img
-                      src={skill.logo}
-                      alt=""
-                      width={20}
-                      height={20}
-                      loading="lazy"
-                      className={cn(
-                        'size-5 object-contain',
-                        skill.invertInDark && 'dark:invert',
-                      )}
-                    />
-                    {skill.name}
-                  </li>
+                  <SkillChip key={skill.name} {...skill} />
                 ))}
               </ul>
             </li>
