@@ -1,6 +1,7 @@
 import { ArrowRight, Code, Download } from 'lucide-react'
 import ButtonLink from '../components/ui/ButtonLink.tsx'
 import heroImage from '../assets/hero.webp'
+import { socialLinks } from '../data/socialLinks.ts'
 
 function Hero() {
   return (
@@ -44,6 +45,22 @@ function Hero() {
               <Download size={20} />
             </ButtonLink>
           </div>
+          {/* -mx-2 cancels the links' padding so the icons line up with the text */}
+          <ul className="-mx-2 flex gap-4">
+            {socialLinks.map(({ label, href, icon: Icon }) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={label}
+                  className="block rounded-full p-2 text-ink-muted transition hover:text-ink active:scale-95"
+                >
+                  <Icon className="size-6" />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/*Image Content*/}
