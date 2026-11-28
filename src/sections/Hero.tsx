@@ -7,7 +7,7 @@ function Hero() {
   return (
     <section
       id="home"
-      className="flex min-h-[calc(100svh-var(--spacing-nav))] items-center px-4 py-8 md:px-8 lg:py-12"
+      className="flex min-h-[calc(100svh-var(--spacing-nav))] items-center px-4 pt-8 pb-16 md:px-8 lg:py-12"
     >
       <div className="mx-auto flex w-full max-w-7xl flex-col gap-12 lg:flex-row lg:items-center lg:justify-between lg:gap-20">
         {/*Text Content*/}
