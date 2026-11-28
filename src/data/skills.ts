@@ -5,6 +5,7 @@ import css3 from '../assets/logos/css3.svg'
 import javascript from '../assets/logos/javascript.svg'
 import tailwindcss from '../assets/logos/tailwindcss.svg'
 import reactjs from '../assets/logos/reactjs.svg'
+import angular from '../assets/logos/angular.svg'
 import nodejs from '../assets/logos/nodejs.svg'
 import express from '../assets/logos/express.svg'
 import dotnet from '../assets/logos/dotnet.svg'
@@ -12,6 +13,7 @@ import postgresql from '../assets/logos/postgresql.svg'
 import mysql from '../assets/logos/mysql.svg'
 import supabase from '../assets/logos/supabase.svg'
 import prisma from '../assets/logos/prisma.svg'
+import heidisql from '../assets/logos/heidisql.png'
 import git from '../assets/logos/git.svg'
 import github from '../assets/logos/github.svg'
 import vscode from '../assets/logos/vscode.svg'
@@ -43,8 +45,9 @@ export const skillCategories: SkillCategory[] = [
       { name: 'HTML5', logo: html5 },
       { name: 'CSS3', logo: css3 },
       { name: 'JavaScript', logo: javascript },
-      { name: 'React.js', logo: reactjs },
       { name: 'Tailwind CSS', logo: tailwindcss },
+      { name: 'React.js', logo: reactjs },
+      { name: 'Angular', logo: angular },
     ],
   },
   {
@@ -59,6 +62,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'MySQL', logo: mysql },
       { name: 'Supabase', logo: supabase },
       { name: 'Prisma ORM', logo: prisma },
+      { name: 'HeidiSQL', logo: heidisql },
     ],
   },
   {
