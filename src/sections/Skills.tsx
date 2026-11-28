@@ -6,8 +6,8 @@ function Skills() {
     <section id="skills" className="px-4 py-16 md:px-8 lg:py-20">
       <div className="mx-auto flex max-w-7xl flex-col gap-12">
         {/* Header */}
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
-          <div className="flex flex-col gap-3 lg:shrink-0">
+        <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-3">
             <p className="flex items-center gap-3 text-sm font-semibold tracking-widest text-label uppercase">
               <span aria-hidden="true" className="h-0.5 w-6 bg-charcoal" />
               My skills
@@ -16,7 +16,7 @@ function Skills() {
               Technologies I Work With
             </h2>
           </div>
-          <p className="max-w-xl text-base leading-relaxed text-ink-muted md:text-lg lg:max-w-md">
+          <p className="max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg">
             The languages, frameworks and tools I use to build full-stack web
             apps — a stack I keep growing with every project.
           </p>
