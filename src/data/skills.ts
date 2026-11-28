@@ -5,7 +5,7 @@ import css3 from '../assets/logos/css3.svg'
 import javascript from '../assets/logos/javascript.svg'
 import tailwindcss from '../assets/logos/tailwindcss.svg'
 import reactjs from '../assets/logos/reactjs.svg'
-import angular from '../assets/logos/angular.svg'
+import angularjs from '../assets/logos/angularjs.svg'
 import nodejs from '../assets/logos/nodejs.svg'
 import express from '../assets/logos/express.svg'
 import dotnet from '../assets/logos/dotnet.svg'
@@ -23,7 +23,7 @@ import claudeCode from '../assets/logos/claude-code.svg'
 import gemini from '../assets/logos/gemini.svg'
 import openai from '../assets/logos/openai.svg'
 
-type Skill = {
+export type Skill = {
   name: string
   logo: string
   invertInDark?: boolean
@@ -47,7 +47,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'JavaScript', logo: javascript },
       { name: 'Tailwind CSS', logo: tailwindcss },
       { name: 'React.js', logo: reactjs },
-      { name: 'Angular', logo: angular },
+      { name: 'AngularJS', logo: angularjs },
     ],
   },
   {
