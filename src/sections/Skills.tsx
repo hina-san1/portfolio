@@ -3,7 +3,7 @@ import { cn } from '../lib/cn.ts'
 
 function Skills() {
   return (
-    <section id="skills" className="px-4 py-16 md:px-8 lg:py-24">
+    <section id="skills" className="px-4 py-16 md:px-8 lg:py-20">
       <div className="mx-auto flex max-w-7xl flex-col gap-12">
         {/* Header */}
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between lg:gap-8">

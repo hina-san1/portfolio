@@ -10,18 +10,14 @@ const stats = [
 
 function About() {
   return (
-    <section id="about" className="px-4 py-16 md:px-8 lg:py-24">
+    <section id="about" className="px-4 py-16 md:px-8 lg:py-20">
       <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
         {/*Text Content*/}
-        <div className="mx-auto flex max-w-150 flex-col items-center gap-8 text-center lg:mx-0 lg:max-w-none lg:items-start lg:text-left">
+        <div className="flex max-w-150 flex-col items-start gap-8 lg:max-w-none">
           <div className="flex flex-col gap-3">
-            <p className="flex items-center justify-center gap-3 text-sm font-semibold tracking-widest text-label uppercase lg:justify-start">
+            <p className="flex items-center gap-3 text-sm font-semibold tracking-widest text-label uppercase">
               <span aria-hidden="true" className="h-0.5 w-6 bg-charcoal" />
               About me
-              <span
-                aria-hidden="true"
-                className="h-0.5 w-6 bg-charcoal lg:hidden"
-              />
             </p>
             <h2 className="text-3xl leading-tight font-bold md:text-4xl lg:text-5xl">
               Hi, I'm RC
@@ -50,7 +46,7 @@ function About() {
             {stats.map((stat) => (
               <div
                 key={stat.label}
-                className="flex flex-col gap-1 px-2 lg:px-6 lg:first:pl-0"
+                className="flex flex-col gap-1 px-2 first:pl-0 lg:px-6"
               >
                 <p className="text-3xl font-bold">{stat.value}</p>
                 <p className="text-sm text-ink-muted">{stat.label}</p>
