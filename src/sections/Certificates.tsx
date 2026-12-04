@@ -28,7 +28,7 @@ function Certificates() {
         </div>
 
         {/* Cards */}
-        <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {newestFirst.map((certificate, index) => (
             <CertificateCard
               key={certificate.title}

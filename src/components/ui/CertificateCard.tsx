@@ -1,6 +1,8 @@
-import { ArrowUpRight, Calendar } from 'lucide-react'
+import { ArrowUpRight, Calendar, ZoomIn } from 'lucide-react'
+import { useState } from 'react'
 import type { Certificate } from '../../data/certificates.ts'
 import { cn } from '../../lib/cn.ts'
+import CertificateModal from './CertificateModal.tsx'
 
 type CertificateCardProps = {
   certificate: Certificate
@@ -22,6 +24,8 @@ function CertificateCard({
   certificate,
   featured = false,
 }: CertificateCardProps) {
+  const [open, setOpen] = useState(false)
+
   const {
     title,
     issuer,
@@ -41,17 +45,33 @@ function CertificateCard({
           'gap-6 bg-tile p-6 text-graphite-0 md:col-span-2 md:flex-row md:items-center md:p-8',
       )}
     >
-      <img
-        src={image}
-        alt={`${title} certificate`}
-        width={1200}
-        height={927}
-        loading="lazy"
+      {/* Inset outline: the card's overflow-hidden clips an outer one */}
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
         className={cn(
-          'aspect-4/3 w-full object-cover',
+          'group relative block w-full overflow-hidden focus-visible:-outline-offset-2',
           featured && 'rounded-xl md:w-auto md:min-w-0 md:flex-1',
         )}
-      />
+      >
+        <img
+          src={image}
+          alt={`View ${title} certificate`}
+          width={1200}
+          height={927}
+          loading="lazy"
+          className="aspect-4/3 w-full object-cover transition duration-300 group-hover:scale-105"
+        />
+        <span
+          aria-hidden="true"
+          className="absolute inset-0 flex items-center justify-center bg-graphite-950/30 opacity-0 transition group-hover:opacity-100 group-focus-visible:opacity-100"
+        >
+          <span className="flex items-center gap-2 rounded-full bg-graphite-0 px-4 py-2 text-sm font-semibold text-graphite-850 shadow-lg">
+            <ZoomIn className="size-4" />
+            View certificate
+          </span>
+        </span>
+      </button>
 
       <div
         className={cn(
@@ -133,6 +153,13 @@ function CertificateCard({
           <ArrowUpRight aria-hidden="true" className="size-4" />
         </a>
       </div>
+
+      {open && (
+        <CertificateModal
+          certificate={certificate}
+          onClose={() => setOpen(false)}
+        />
+      )}
     </li>
   )
 }
