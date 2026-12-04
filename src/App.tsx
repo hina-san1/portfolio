@@ -4,6 +4,7 @@ import About from './sections/About.tsx'
 import Skills from './sections/Skills.tsx'
 import Projects from './sections/Projects.tsx'
 import Education from './sections/Education.tsx'
+import Certificates from './sections/Certificates.tsx'
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Skills />
         <Projects />
         <Education />
+        <Certificates />
       </main>
     </>
   )
