@@ -32,7 +32,7 @@ function CertificateModal({ certificate, onClose }: CertificateModalProps) {
       }}
       className="m-auto max-h-11/12 w-fit max-w-11/12 overflow-hidden rounded-3xl bg-surface text-ink shadow-2xl backdrop:bg-graphite-950/70 open:flex open:flex-col"
     >
-      <div className="flex items-center gap-3 border-b border-line p-4 md:gap-4 md:px-6">
+      <div className="flex flex-wrap items-center gap-3 border-b border-line p-4 md:flex-nowrap md:gap-4 md:px-6">
         <div className="min-w-0 flex-1">
           <p className="text-xs font-semibold tracking-widest text-label uppercase">
             {issuer} · {platform}
@@ -48,7 +48,7 @@ function CertificateModal({ certificate, onClose }: CertificateModalProps) {
           href={verifyUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="hidden items-center gap-2 rounded-full bg-surface-2 px-4 py-2.5 text-sm font-medium transition hover:bg-line active:scale-95 md:inline-flex"
+          className="order-last inline-flex basis-full items-center justify-center gap-2 rounded-full bg-surface-2 px-4 py-2.5 text-sm font-medium transition hover:bg-line active:scale-95 md:order-0 md:basis-auto"
         >
           Verify credential
           <ArrowUpRight aria-hidden="true" className="size-4" />
