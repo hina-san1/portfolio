@@ -143,9 +143,9 @@ function CertificateCard({
           target="_blank"
           rel="noopener noreferrer"
           className={cn(
-            'mt-auto flex items-center gap-1.5 self-start pt-4 text-sm font-semibold hover:underline',
+            'mt-auto flex items-center gap-1.5 self-start pt-4 text-sm font-semibold underline decoration-transparent decoration-2 underline-offset-4 hover:decoration-ink',
             featured &&
-              'mt-2 rounded-full bg-graphite-0 px-5 py-2.5 text-graphite-850 transition hover:bg-graphite-100 hover:no-underline active:scale-95',
+              'mt-2 rounded-full bg-graphite-0 px-5 py-2.5 text-graphite-850 no-underline transition hover:bg-graphite-100 active:scale-95',
           )}
         >
           Verify credential
