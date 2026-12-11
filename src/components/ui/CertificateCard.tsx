@@ -40,7 +40,7 @@ function CertificateCard({
   return (
     <li
       className={cn(
-        'flex flex-col overflow-hidden rounded-3xl bg-surface-2 shadow-xl shadow-graphite-950/5',
+        'flex flex-col overflow-hidden rounded-3xl border border-line bg-surface-2 shadow-xl shadow-graphite-950/5',
         featured &&
           'gap-6 bg-tile p-6 text-graphite-0 md:col-span-2 md:flex-row md:items-center md:p-8',
       )}

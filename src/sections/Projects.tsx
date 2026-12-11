@@ -17,8 +17,8 @@ function Projects() {
             </h2>
           </div>
           <p className="max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg">
-            Live, full-stack web apps I've designed and built — try them out or
-            dig into the code.
+            Live, full-stack web apps I've designed and built to solve real
+            problems — try them out and explore how they work.
           </p>
         </div>
 

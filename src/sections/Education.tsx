@@ -18,8 +18,9 @@ function Education() {
             </h2>
           </div>
           <p className="max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg">
-            From my first classrooms in Manila to a degree in Information
-            Technology — each step built the foundation for the work I do today.
+            From my early education through my degree in Information Technology,
+            every stage shaped the foundation and discipline behind my skills
+            today.
           </p>
         </div>
 

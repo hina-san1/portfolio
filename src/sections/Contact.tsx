@@ -155,6 +155,8 @@ function Contact() {
                 type="text"
                 required
                 maxLength={100}
+                pattern="[\p{L}\p{M}][\p{L}\p{M} .'\-]*"
+                title="Use letters only. Spaces, hyphens, apostrophes and periods are allowed."
                 autoComplete="name"
                 placeholder="Your name"
                 defaultValue={state.fields.name}

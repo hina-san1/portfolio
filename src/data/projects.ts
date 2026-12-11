@@ -3,7 +3,7 @@ import reactjs from '../assets/logos/reactjs.svg'
 import tailwindcss from '../assets/logos/tailwindcss.svg'
 import nodejs from '../assets/logos/nodejs.svg'
 import express from '../assets/logos/express.svg'
-import postgresql from '../assets/logos/postgresql.svg'
+import supabase from '../assets/logos/supabase.svg'
 import prisma from '../assets/logos/prisma.svg'
 import gemini from '../assets/logos/gemini.svg'
 import dotnet from '../assets/logos/dotnet.svg'
@@ -61,7 +61,7 @@ export const projects: Project[] = [
       { name: 'Tailwind CSS', logo: tailwindcss },
       { name: 'Node.js', logo: nodejs },
       { name: 'Express', logo: express, invertInDark: true },
-      { name: 'PostgreSQL', logo: postgresql },
+      { name: 'Supabase', logo: supabase },
       { name: 'Prisma', logo: prisma },
       { name: 'Gemini API', logo: gemini },
     ],

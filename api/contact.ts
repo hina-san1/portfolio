@@ -1,6 +1,7 @@
 import { Resend } from 'resend'
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+const NAME_PATTERN = /^[\p{L}\p{M}][\p{L}\p{M} .'-]*$/u
 
 const MAX_LENGTH = {
   name: 100,
@@ -45,6 +46,9 @@ export async function POST(request: Request): Promise<Response> {
   }
   if (!EMAIL_PATTERN.test(email)) {
     return fail('Please enter a valid email address.')
+  }
+  if (!NAME_PATTERN.test(name)) {
+    return fail('Please enter a valid name.')
   }
   if (
     name.length > MAX_LENGTH.name ||
