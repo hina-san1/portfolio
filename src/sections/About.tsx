@@ -13,7 +13,10 @@ function About() {
     <section id="about" className="px-4 py-16 md:px-8 lg:py-20">
       <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
         {/*Text Content*/}
-        <div className="flex max-w-150 flex-col items-start gap-8 lg:max-w-none">
+        <div
+          data-aos="fade-up"
+          className="flex max-w-150 flex-col items-start gap-8 lg:max-w-none"
+        >
           <div className="flex flex-col gap-3">
             <p className="flex items-center gap-3 text-sm font-semibold tracking-widest text-label uppercase">
               <span aria-hidden="true" className="h-0.5 w-6 bg-charcoal" />
@@ -60,7 +63,11 @@ function About() {
         </div>
 
         {/*Image Content*/}
-        <div className="relative justify-self-center lg:order-first lg:ml-6 lg:justify-self-start">
+        <div
+          data-aos="fade-up"
+          data-aos-delay="150"
+          className="relative justify-self-center lg:order-first lg:ml-6 lg:justify-self-start"
+        >
           <div
             aria-hidden="true"
             className="absolute inset-0 translate-x-1/6 scale-90 rotate-10 rounded-[7%] bg-tile"

@@ -79,7 +79,7 @@ function Contact() {
   return (
     <section id="contact" className="px-4 py-16 md:px-8 lg:py-20">
       <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:gap-16">
-        <div className="flex flex-col gap-8">
+        <div data-aos="fade-up" className="flex flex-col gap-8">
           {/* Header */}
           <div className="flex flex-col gap-4">
             <div className="flex flex-col gap-3">
@@ -132,7 +132,11 @@ function Contact() {
         </div>
 
         {/* Form */}
-        <div className="flex flex-col gap-6 self-start rounded-3xl bg-surface-2 p-6 md:p-8">
+        <div
+          data-aos="fade-up"
+          data-aos-delay="150"
+          className="flex flex-col gap-6 self-start rounded-3xl bg-surface-2 p-6 md:p-8"
+        >
           <h3
             id="contact-form-title"
             className="text-xl leading-snug font-semibold md:text-2xl"

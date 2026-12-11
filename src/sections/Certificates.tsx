@@ -11,7 +11,7 @@ function Certificates() {
     <section id="certificates" className="px-4 py-16 md:px-8 lg:py-20">
       <div className="mx-auto flex max-w-7xl flex-col gap-12">
         {/* Header */}
-        <div className="flex flex-col gap-4">
+        <div data-aos="fade-up" className="flex flex-col gap-4">
           <div className="flex flex-col gap-3">
             <p className="flex items-center gap-3 text-sm font-semibold tracking-widest text-label uppercase">
               <span aria-hidden="true" className="h-0.5 w-6 bg-charcoal" />

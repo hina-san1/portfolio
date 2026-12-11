@@ -39,6 +39,7 @@ function CertificateCard({
 
   return (
     <li
+      data-aos="fade-up"
       className={cn(
         'flex flex-col overflow-hidden rounded-3xl border border-line bg-surface-2 shadow-xl shadow-graphite-950/5',
         featured &&

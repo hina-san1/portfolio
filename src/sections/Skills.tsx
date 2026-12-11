@@ -6,7 +6,7 @@ function Skills() {
     <section id="skills" className="px-4 py-16 md:px-8 lg:py-20">
       <div className="mx-auto flex max-w-7xl flex-col gap-12">
         {/* Header */}
-        <div className="flex flex-col gap-4">
+        <div data-aos="fade-up" className="flex flex-col gap-4">
           <div className="flex flex-col gap-3">
             <p className="flex items-center gap-3 text-sm font-semibold tracking-widest text-label uppercase">
               <span aria-hidden="true" className="h-0.5 w-6 bg-charcoal" />
@@ -24,29 +24,34 @@ function Skills() {
 
         {/* Cards */}
         <ul className="grid gap-4 md:grid-cols-2 md:gap-6">
-          {skillCategories.map(({ title, description, icon: Icon, skills }) => (
-            <li
-              key={title}
-              className="flex flex-col gap-6 rounded-3xl border border-line bg-surface p-6 shadow-xl shadow-graphite-950/5 md:p-7"
-            >
-              <div className="flex items-center gap-4">
-                <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-tile text-graphite-0">
-                  <Icon size={24} />
+          {skillCategories.map(
+            ({ title, description, icon: Icon, skills }, index) => (
+              <li
+                key={title}
+                data-aos="fade-up"
+                // Staggers the two cards that share a row
+                data-aos-delay={(index % 2) * 100}
+                className="flex flex-col gap-6 rounded-3xl border border-line bg-surface p-6 shadow-xl shadow-graphite-950/5 md:p-7"
+              >
+                <div className="flex items-center gap-4">
+                  <div className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-tile text-graphite-0">
+                    <Icon size={24} />
+                  </div>
+                  <div>
+                    <h3 className="text-lg leading-snug font-semibold md:text-xl">
+                      {title}
+                    </h3>
+                    <p className="text-sm text-ink-muted">{description}</p>
+                  </div>
                 </div>
-                <div>
-                  <h3 className="text-lg leading-snug font-semibold md:text-xl">
-                    {title}
-                  </h3>
-                  <p className="text-sm text-ink-muted">{description}</p>
-                </div>
-              </div>
-              <ul className="flex flex-wrap gap-2 md:gap-2.5">
-                {skills.map((skill) => (
-                  <SkillChip key={skill.name} {...skill} />
-                ))}
-              </ul>
-            </li>
-          ))}
+                <ul className="flex flex-wrap gap-2 md:gap-2.5">
+                  {skills.map((skill) => (
+                    <SkillChip key={skill.name} {...skill} />
+                  ))}
+                </ul>
+              </li>
+            ),
+          )}
         </ul>
       </div>
     </section>

@@ -13,7 +13,10 @@ function Hero() {
         {/*Text Content*/}
         <div className="mx-auto flex max-w-150 flex-col items-center gap-8 text-center lg:mx-0 lg:max-w-none lg:items-start lg:text-left">
           <div className="flex flex-col gap-3">
-            <p className="flex items-center justify-center gap-3 text-sm font-semibold tracking-widest text-label uppercase lg:justify-start">
+            <p
+              data-aos="fade-up"
+              className="flex items-center justify-center gap-3 text-sm font-semibold tracking-widest text-label uppercase lg:justify-start"
+            >
               <span aria-hidden="true" className="h-0.5 w-6 bg-charcoal" />
               Hello, I'm
               <span
@@ -21,21 +24,37 @@ function Hero() {
                 className="h-0.5 w-6 bg-charcoal lg:hidden"
               />
             </p>
-            <h1 className="text-4xl leading-tight font-bold tracking-tight md:text-5xl lg:text-6xl">
+            <h1
+              data-aos="fade-up"
+              data-aos-delay="100"
+              className="text-4xl leading-tight font-bold tracking-tight md:text-5xl lg:text-6xl"
+            >
               Raymond Charles <span className="text-name">Jimenez</span>
             </h1>
-            <p className="text-lg leading-relaxed md:text-xl">
+            <p
+              data-aos="fade-up"
+              data-aos-delay="200"
+              className="text-lg leading-relaxed md:text-xl"
+            >
               Aspiring{' '}
               <span className="font-semibold text-label">Full-Stack</span> Web
               Developer
             </p>
           </div>
-          <p className="max-w-lg text-base leading-relaxed text-ink-muted">
+          <p
+            data-aos="fade-up"
+            data-aos-delay="300"
+            className="max-w-lg text-base leading-relaxed text-ink-muted"
+          >
             I build modern, responsive, and user-friendly web applications,
             combining thoughtful interface design with functional and reliable
             solutions.
           </p>
-          <div className="flex w-full flex-col gap-3 md:w-auto md:flex-row md:gap-4">
+          <div
+            data-aos="fade-up"
+            data-aos-delay="400"
+            className="flex w-full flex-col gap-3 md:w-auto md:flex-row md:gap-4"
+          >
             <ButtonLink href="#projects" size="lg">
               View Projects
               <ArrowRight size={20} />
@@ -46,7 +65,11 @@ function Hero() {
             </ButtonLink>
           </div>
           {/* -mx-2 cancels the links' padding so the icons line up with the text */}
-          <ul className="-mx-2 flex gap-4">
+          <ul
+            data-aos="fade-up"
+            data-aos-delay="500"
+            className="-mx-2 flex gap-4"
+          >
             {socialLinks.map(({ label, href, icon: Icon }) => (
               <li key={label}>
                 <a
@@ -64,7 +87,11 @@ function Hero() {
         </div>
 
         {/*Image Content*/}
-        <div className="relative mx-auto w-fit shrink-0 lg:mx-0">
+        <div
+          data-aos="fade-up"
+          data-aos-delay="200"
+          className="relative mx-auto w-fit shrink-0 lg:mx-0"
+        >
           <div
             aria-hidden="true"
             className="absolute bottom-0 aspect-square w-full -translate-x-1/10 -translate-y-1/10 rounded-full bg-blob-back"
