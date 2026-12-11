@@ -52,9 +52,9 @@ export const projects: Project[] = [
     description:
       'A GPS-driven platform where residents report damaged roads, broken streetlights and other community issues with photos and their location — while admins track every report on a live map and analytics dashboard.',
     features: [
-      'Geo-fenced GPS maps for residents and admins',
-      'AI photo-based report suggestions with auto face-blurring',
-      'Analytics dashboard with status-based map pins',
+      'Geo-fenced GPS maps for residents and admins.',
+      'AI photo-based report suggestions with auto face-blurring.',
+      'Analytics dashboard with status-based map pins.',
     ],
     tech: [
       { name: 'React', logo: reactjs },
@@ -119,9 +119,9 @@ export const projects: Project[] = [
     description:
       'A coffee ordering and management system — customers browse the menu by category and check out with automatic tax and totals, while admins manage orders from a dashboard with stat cards, data tables and charts.',
     features: [
-      'Menu filtering by category (Iced, Hot, Matcha)',
-      'Cart with automatic tax and total',
-      'Admin dashboard with stat cards, tables and charts',
+      'Menu filtering by category (Iced, Hot, Matcha).',
+      'Cart with automatic tax and total.',
+      'Admin dashboard with stat cards, tables and charts.',
     ],
     tech: [
       { name: 'ASP.NET MVC', logo: dotnet },
