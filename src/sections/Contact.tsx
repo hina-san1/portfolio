@@ -107,27 +107,25 @@ function Contact() {
 
           <ul className="flex flex-col gap-5">
             {contactInfo.map(({ label, value, href, icon: Icon }) => (
-              <li key={label} className="flex items-center gap-4">
-                <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-tile text-graphite-0">
-                  <Icon size={20} aria-hidden="true" />
-                </span>
-                <div className="flex min-w-0 flex-col gap-0.5">
-                  <p className="text-xs text-label">{label}</p>
-                  {href ? (
-                    <a
-                      href={href}
-                      {...(href.startsWith('http') && {
-                        target: '_blank',
-                        rel: 'noopener noreferrer',
-                      })}
-                      className="font-medium wrap-break-word underline decoration-transparent decoration-2 underline-offset-4 hover:decoration-ink"
-                    >
+              <li key={label}>
+                <a
+                  href={href}
+                  {...(href.startsWith('http') && {
+                    target: '_blank',
+                    rel: 'noopener noreferrer',
+                  })}
+                  className="group flex w-fit max-w-full items-center gap-4 rounded-xl"
+                >
+                  <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-tile text-graphite-0 transition group-hover:opacity-90 group-active:scale-95">
+                    <Icon size={20} aria-hidden="true" />
+                  </span>
+                  <span className="flex min-w-0 flex-col gap-0.5">
+                    <span className="text-xs text-label">{label}</span>
+                    <span className="font-medium wrap-break-word underline decoration-transparent decoration-2 underline-offset-4 group-hover:decoration-ink">
                       {value}
-                    </a>
-                  ) : (
-                    <p className="font-medium">{value}</p>
-                  )}
-                </div>
+                    </span>
+                  </span>
+                </a>
               </li>
             ))}
           </ul>

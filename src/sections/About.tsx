@@ -73,12 +73,12 @@ function About() {
             loading="lazy"
             className="relative block h-64 w-auto rounded-[7%] rounded-tr-[30%] shadow-lg md:h-80 lg:h-100 xl:h-116"
           />
-          <div className="absolute -bottom-2 -left-6 flex items-center gap-3 rounded-2xl border border-line bg-surface px-4 py-3 shadow-xl">
-            <div className="flex size-9 items-center justify-center rounded-lg bg-tile text-graphite-0 dark:bg-graphite-0 dark:text-graphite-950">
+          <div className="absolute -bottom-2 -left-6 flex items-center gap-3 rounded-2xl bg-tile px-4 py-3 text-graphite-0 shadow-xl dark:bg-graphite-0 dark:text-graphite-850">
+            <div className="flex size-9 items-center justify-center rounded-lg bg-graphite-0 text-tile dark:bg-tile dark:text-graphite-0">
               <Sprout size={18} />
             </div>
             <div>
-              <p className="text-xs text-ink-muted">Dedicated to</p>
+              <p className="text-xs opacity-70">Dedicated to</p>
               <p className="text-sm font-semibold">Learning & upskilling</p>
             </div>
           </div>

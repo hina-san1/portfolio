@@ -1,18 +1,18 @@
-import { Link, Mail, MapPin, Phone } from 'lucide-react'
+import { Link, Mail, Phone } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
 type ContactItem = {
   label: string
   value: string
-  href?: string
+  href: string
   icon: LucideIcon
 }
 
 export const contactInfo: ContactItem[] = [
   {
     label: 'Email',
-    value: 'raydenraydze@gmail.com',
-    href: 'mailto:raydenraydze@gmail.com',
+    value: 'raymond.charles.jimenez1@gmail.com',
+    href: 'mailto:raymond.charles.jimenez1@gmail.com',
     icon: Mail,
   },
   {
@@ -27,5 +27,4 @@ export const contactInfo: ContactItem[] = [
     href: 'https://www.linkedin.com/in/rc-jimenez/',
     icon: Link,
   },
-  { label: 'Location', value: 'Makati City, Philippines', icon: MapPin },
 ]
