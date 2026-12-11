@@ -29,7 +29,7 @@ function CertificateModal({ certificate, onClose }: CertificateModalProps) {
       target="_blank"
       rel="noopener noreferrer"
       className={cn(
-        'items-center justify-center gap-2 rounded-full px-4 py-2.5 text-sm font-medium transition active:scale-95',
+        'items-center justify-center gap-2 rounded-full bg-primary px-4 py-2.5 text-sm font-medium text-on-primary transition hover:opacity-90 active:scale-95 active:opacity-80',
         className,
       )}
     >
@@ -61,7 +61,7 @@ function CertificateModal({ certificate, onClose }: CertificateModalProps) {
             {title}
           </h2>
         </div>
-        {renderVerifyLink('hidden bg-surface-2 hover:bg-line md:inline-flex')}
+        {renderVerifyLink('hidden md:inline-flex')}
         <button
           type="button"
           onClick={close}
@@ -81,9 +81,7 @@ function CertificateModal({ certificate, onClose }: CertificateModalProps) {
           height={927}
           className="mx-auto h-auto max-h-[calc(100svh-13rem)] w-auto max-w-full rounded-xl border border-line"
         />
-        {renderVerifyLink(
-          'mt-4 flex bg-primary text-on-primary hover:opacity-90 active:opacity-80 md:hidden',
-        )}
+        {renderVerifyLink('mt-4 flex md:hidden')}
       </div>
     </dialog>
   )
