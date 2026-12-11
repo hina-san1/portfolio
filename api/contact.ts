@@ -1,7 +1,5 @@
 import { Resend } from 'resend'
 
-const resend = new Resend(process.env.RESEND_API_KEY)
-
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
 const MAX_LENGTH = {
@@ -57,16 +55,30 @@ export async function POST(request: Request): Promise<Response> {
     return fail('One of the fields is too long.')
   }
 
-  const { error } = await resend.emails.send({
-    from: 'Portfolio <onboarding@resend.dev>',
-    to: process.env.CONTACT_TO_EMAIL ?? '',
-    replyTo: email,
-    subject: `[Portfolio] ${subject}`,
-    text: `From: ${name} <${email}>\n\n${message}`,
-  })
+  const apiKey = process.env.RESEND_API_KEY
+  const to = process.env.CONTACT_TO_EMAIL
+  if (!apiKey || !to) {
+    const missing = [!apiKey && 'RESEND_API_KEY', !to && 'CONTACT_TO_EMAIL']
+    console.error('Missing env vars:', missing.filter(Boolean).join(', '))
+    return fail('Something went wrong. Please try again later.', 500)
+  }
 
-  if (error) {
-    console.error('Resend error:', error)
+  try {
+    const resend = new Resend(apiKey)
+    const { error } = await resend.emails.send({
+      from: 'Portfolio <onboarding@resend.dev>',
+      to,
+      replyTo: email,
+      subject: `[Portfolio] ${subject}`,
+      text: `From: ${name} <${email}>\n\n${message}`,
+    })
+
+    if (error) {
+      console.error('Resend error:', error)
+      return fail('Something went wrong. Please try again later.', 500)
+    }
+  } catch (error) {
+    console.error('Send failed:', error)
     return fail('Something went wrong. Please try again later.', 500)
   }
 
