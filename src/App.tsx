@@ -1,4 +1,5 @@
 ﻿import Navbar from './components/layout/Navbar.tsx'
+import Footer from './components/layout/Footer.tsx'
 import Hero from './sections/Hero.tsx'
 import About from './sections/About.tsx'
 import Skills from './sections/Skills.tsx'
@@ -20,6 +21,7 @@ function App() {
         <Certificates />
         <Contact />
       </main>
+      <Footer />
     </>
   )
 }
