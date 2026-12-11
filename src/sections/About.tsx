@@ -15,6 +15,7 @@ function About() {
         {/*Text Content*/}
         <div
           data-aos="fade-up"
+          data-aos-delay="150"
           className="flex max-w-150 flex-col items-start gap-8 lg:max-w-none"
         >
           <div className="flex flex-col gap-3">
@@ -65,8 +66,7 @@ function About() {
         {/*Image Content*/}
         <div
           data-aos="fade-up"
-          data-aos-delay="150"
-          className="relative justify-self-center lg:order-first lg:ml-6 lg:justify-self-start"
+          className="relative order-first justify-self-center lg:ml-6 lg:justify-self-start"
         >
           <div
             aria-hidden="true"
