@@ -42,7 +42,7 @@ function ProjectCard({ project, reversed = false }: ProjectCardProps) {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="group relative block w-full focus-visible:-outline-offset-2"
+            className="group relative block w-full cursor-pointer focus-visible:-outline-offset-2"
           >
             <img
               src={screens[0].image}
@@ -50,7 +50,7 @@ function ProjectCard({ project, reversed = false }: ProjectCardProps) {
               width={1600}
               height={761}
               loading="lazy"
-              className="h-auto w-full"
+              className="h-auto w-full transition duration-300 group-hover:scale-105"
             />
             <span className="absolute right-2 bottom-2 flex items-center gap-2 rounded-full bg-surface px-3 py-1.5 text-xs shadow-lg shadow-graphite-950/20 transition group-hover:bg-surface-2 group-active:scale-95 group-active:bg-line md:right-3 md:bottom-3 md:px-4 md:py-2 md:text-sm">
               <CirclePlay aria-hidden="true" className="size-4" />

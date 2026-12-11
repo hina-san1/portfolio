@@ -78,7 +78,7 @@ function About() {
             width={1192}
             height={1320}
             loading="lazy"
-            className="relative block h-64 w-auto rounded-[7%] rounded-tr-[30%] shadow-lg md:h-80 lg:h-100 xl:h-116"
+            className="relative block h-64 w-auto cursor-pointer rounded-[7%] rounded-tr-[30%] shadow-lg transition duration-300 hover:scale-105 md:h-80 lg:h-100 xl:h-116"
           />
           <div className="absolute -bottom-2 -left-6 flex items-center gap-3 rounded-2xl bg-tile px-4 py-3 text-graphite-0 shadow-xl dark:bg-graphite-0 dark:text-graphite-850">
             <div className="flex size-9 items-center justify-center rounded-lg bg-graphite-0 text-tile dark:bg-tile dark:text-graphite-0">
