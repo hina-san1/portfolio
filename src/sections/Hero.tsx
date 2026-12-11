@@ -59,7 +59,12 @@ function Hero() {
               View Projects
               <ArrowRight size={20} />
             </ButtonLink>
-            <ButtonLink href="/cv.pdf" download variant="outline" size="lg">
+            <ButtonLink
+              href="/cv.pdf"
+              download="Raymond_Charles_Jimenez_Resume.pdf"
+              variant="outline"
+              size="lg"
+            >
               Download CV
               <Download size={20} />
             </ButtonLink>
