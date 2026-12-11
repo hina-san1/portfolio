@@ -46,7 +46,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'CSS3', logo: css3 },
       { name: 'JavaScript', logo: javascript },
       { name: 'Tailwind CSS', logo: tailwindcss },
-      { name: 'React.js', logo: reactjs },
+      { name: 'React', logo: reactjs },
       { name: 'AngularJS', logo: angularjs },
     ],
   },
