@@ -72,10 +72,11 @@ function WalkthroughModal({ project, onClose }: WalkthroughModalProps) {
             href={liveUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-2 rounded-full bg-surface-2 px-4 py-2.5 text-sm font-medium transition hover:bg-line active:scale-95 md:inline-flex"
+            className="inline-flex size-10 shrink-0 items-center justify-center gap-2 rounded-full bg-surface-2 text-sm font-medium transition hover:bg-line active:scale-95 md:size-auto md:px-4 md:py-2.5"
           >
-            Try it live
-            <ArrowUpRight aria-hidden="true" className="size-4" />
+            {/* Icon-only on small screens; the label stays for screen readers */}
+            <span className="sr-only md:not-sr-only">Try it live</span>
+            <ArrowUpRight aria-hidden="true" className="size-5 md:size-4" />
           </a>
           <button
             type="button"
